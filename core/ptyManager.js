@@ -1,38 +1,116 @@
 /**
  * PTY Manager — real terminal sessions using node-pty
  *
+ * Cross-platform: Windows uses prebuilds, Linux/Mac rebuilds from source.
+ * Falls back to a "dumb" pipe-based terminal if node-pty fails to load.
+ *
  * - Each terminal starts CWD = WORKSPACE
  * - Supports up to 9 named terminals (tid 1-9)
  * - Keeps full scrollback history for AI reads
  * - Emits events so WebSocket layer can push output to browser
  * - AI uses <trm>cmd</trm> tags routed through runCommand()
  */
-const pty         = require('node-pty');
-const os          = require('os');
-const fs          = require('fs');
-const path        = require('path');
+
+const os           = require('os');
+const fs           = require('fs');
+const path         = require('path');
 const EventEmitter = require('events');
+const { execSync } = require('child_process');
 
 const { WORKSPACE, LOGS_DIR, IS_WINDOWS } = require('./config');
 
 const SCROLLBACK_LIMIT = 300_000;
 
-// ── Global event bus — WebSocket layer subscribes to this ─────
+// ── Safe node-pty loader ──────────────────────────────────────
+let pty = null;
+
+function _tryLoadPty() {
+  try {
+    pty = require('node-pty');
+    console.log('[ptyManager] node-pty loaded successfully.');
+    return true;
+  } catch (e) {
+    console.warn('[ptyManager] node-pty failed to load:', e.message);
+    return false;
+  }
+}
+
+function _tryRebuildPty() {
+  if (IS_WINDOWS) return false; // Windows prebuilds should always work
+  const ptyPath = path.join(__dirname, '..', 'node_modules', 'node-pty');
+  if (!fs.existsSync(ptyPath)) return false;
+
+  const strategies = [
+    { cmd: 'npm rebuild node-pty', cwd: path.join(__dirname, '..') },
+    { cmd: 'node-gyp rebuild',     cwd: ptyPath },
+    { cmd: 'npx node-gyp rebuild', cwd: ptyPath },
+  ];
+
+  for (const { cmd, cwd } of strategies) {
+    try {
+      console.log(`[ptyManager] Trying: ${cmd}`);
+      execSync(cmd, { cwd, stdio: 'pipe' });
+      console.log(`[ptyManager] Rebuild succeeded with: ${cmd}`);
+      return true;
+    } catch (_) {
+      // try next
+    }
+  }
+  return false;
+}
+
+// Try load → rebuild → try load again
+if (!_tryLoadPty()) {
+  console.log('[ptyManager] Attempting to rebuild node-pty from source...');
+  if (_tryRebuildPty()) {
+    // Clear require cache so the freshly built binary is picked up
+    const ptyModuleKey = require.resolve('node-pty');
+    delete require.cache[ptyModuleKey];
+    if (!_tryLoadPty()) {
+      console.error('[ptyManager] node-pty still failed after rebuild. Falling back to spawn-based terminal.');
+    }
+  } else {
+    console.error('[ptyManager] Rebuild failed. Falling back to spawn-based terminal.');
+    console.error('[ptyManager] Install build tools: sudo apt-get install -y python3 make g++');
+  }
+}
+
+// ── Global event bus ──────────────────────────────────────────
 const ptyEvents = new EventEmitter();
 ptyEvents.setMaxListeners(50);
 
 // ── Terminal registry ─────────────────────────────────────────
-// Map<tid: number, PtySession>
 const _terminals = new Map();
 
+// ── ANSI stripper ─────────────────────────────────────────────
+const _ANSI_RE = /\x1b(?:\[[0-9;]*[mGKHFJABCDPXSTsu]|\][^\x07]*\x07|[@-Z\\-_])/g;
+function _stripAnsi(text) {
+  return text.replace(_ANSI_RE, '');
+}
+
+// ── Log file helpers ──────────────────────────────────────────
+function _logPath(tid) {
+  return path.join(LOGS_DIR, `terminal_${tid}.log`);
+}
+function _writeLog(tid, text) {
+  try { fs.writeFileSync(_logPath(tid), _stripAnsi(text), 'utf8'); } catch (_) {}
+}
+function _appendLog(tid, text) {
+  try { fs.appendFileSync(_logPath(tid), _stripAnsi(text), 'utf8'); } catch (_) {}
+}
+
+// ═════════════════════════════════════════════════════════════
+// PTY-based session (node-pty available)
+// ═════════════════════════════════════════════════════════════
 class PtySession {
   constructor(tid) {
-    this.tid      = tid;
-    this.name     = `Terminal ${tid}`;
-    this.created  = Date.now();
-    this.history  = '';   // raw output scrollback (for browser)
-    this.logText  = '';   // ANSI-stripped log (for AI reads)
-    this._dead    = false;
+    this.tid     = tid;
+    this.name    = `Terminal ${tid}`;
+    this.created = Date.now();
+    this.history = '';
+    this.logText = '';
+    this._dead   = false;
+    this._type   = 'pty';
 
     const shell = IS_WINDOWS
       ? 'powershell.exe'
@@ -48,20 +126,16 @@ class PtySession {
       env:   { ...process.env, TERM: 'xterm-256color', COLORTERM: 'truecolor' },
     });
 
-    // Append output to scrollback and emit to WS clients
     this.ptyProc.onData(data => {
       this.history += data;
-      if (this.history.length > SCROLLBACK_LIMIT) {
+      if (this.history.length > SCROLLBACK_LIMIT)
         this.history = this.history.slice(-SCROLLBACK_LIMIT);
-      }
-      // Strip ANSI for AI log
+
       this.logText += _stripAnsi(data);
-      if (this.logText.length > SCROLLBACK_LIMIT) {
+      if (this.logText.length > SCROLLBACK_LIMIT)
         this.logText = this.logText.slice(-SCROLLBACK_LIMIT);
-      }
-      // Also append to file log
+
       _appendLog(tid, data);
-      // Broadcast to WS subscribers
       ptyEvents.emit('data', { tid, data });
     });
 
@@ -70,7 +144,6 @@ class PtySession {
       ptyEvents.emit('exit', { tid });
     });
 
-    // Log session start
     const banner = `=== Terminal ${tid} opened at ${new Date().toLocaleTimeString()} ===\n`;
     this.logText += banner;
     _writeLog(tid, banner);
@@ -78,33 +151,18 @@ class PtySession {
 
   write(text) {
     if (this._dead) return;
-    try {
-      this.ptyProc.write(text);
-    } catch (_) {}
+    try { this.ptyProc.write(text); } catch (_) {}
   }
 
   resize(cols, rows) {
     if (this._dead) return;
-    try {
-      this.ptyProc.resize(Math.max(1, cols), Math.max(1, rows));
-    } catch (_) {}
+    try { this.ptyProc.resize(Math.max(1, cols), Math.max(1, rows)); } catch (_) {}
   }
 
-  snapshot() {
-    return { data: this.history, cursor: this.history.length };
-  }
-
-  readFrom(cursor) {
-    return { data: this.history.slice(cursor), cursor: this.history.length };
-  }
-
-  readLog() {
-    return this.logText || `(Terminal ${this.tid} has no output yet)`;
-  }
-
-  alive() {
-    return !this._dead;
-  }
+  snapshot()        { return { data: this.history, cursor: this.history.length }; }
+  readFrom(cursor)  { return { data: this.history.slice(cursor), cursor: this.history.length }; }
+  readLog()         { return this.logText || `(Terminal ${this.tid} has no output yet)`; }
+  alive()           { return !this._dead; }
 
   kill() {
     if (this._dead) return;
@@ -113,54 +171,122 @@ class PtySession {
   }
 }
 
-// ── ANSI stripper ─────────────────────────────────────────────
-const _ANSI_RE = /\x1b(?:\[[0-9;]*[mGKHFJABCDPXSTsu]|\][^\x07]*\x07|[@-Z\\-_])/g;
-function _stripAnsi(text) {
-  return text.replace(_ANSI_RE, '');
+// ═════════════════════════════════════════════════════════════
+// Fallback spawn-based session (no node-pty)
+// ═════════════════════════════════════════════════════════════
+const { spawn } = require('child_process');
+
+class SpawnSession {
+  constructor(tid) {
+    this.tid     = tid;
+    this.name    = `Terminal ${tid}`;
+    this.created = Date.now();
+    this.history = '';
+    this.logText = '';
+    this._dead   = false;
+    this._type   = 'spawn';
+    this._cmdQueue = [];
+    this._proc   = null;
+
+    this._startShell();
+
+    const banner = `=== Terminal ${tid} (fallback mode) opened at ${new Date().toLocaleTimeString()} ===\n`;
+    this._append(banner);
+    _writeLog(tid, banner);
+  }
+
+  _startShell() {
+    const shell = IS_WINDOWS ? 'powershell.exe' : (process.env.SHELL || '/bin/bash');
+    const args  = IS_WINDOWS ? [] : ['-i'];
+
+    this._proc = spawn(shell, args, {
+      cwd:   WORKSPACE,
+      env:   { ...process.env, TERM: 'xterm-256color' },
+      stdio: ['pipe', 'pipe', 'pipe'],
+    });
+
+    const onData = (data) => {
+      const text = data.toString();
+      this._append(text);
+      ptyEvents.emit('data', { tid: this.tid, data: text });
+    };
+
+    this._proc.stdout.on('data', onData);
+    this._proc.stderr.on('data', onData);
+
+    this._proc.on('exit', () => {
+      this._dead = true;
+      ptyEvents.emit('exit', { tid: this.tid });
+    });
+
+    this._proc.on('error', (err) => {
+      const msg = `\r\n[Shell error: ${err.message}]\r\n`;
+      this._append(msg);
+      ptyEvents.emit('data', { tid: this.tid, data: msg });
+      this._dead = true;
+    });
+  }
+
+  _append(text) {
+    this.history += text;
+    if (this.history.length > SCROLLBACK_LIMIT)
+      this.history = this.history.slice(-SCROLLBACK_LIMIT);
+
+    this.logText += _stripAnsi(text);
+    if (this.logText.length > SCROLLBACK_LIMIT)
+      this.logText = this.logText.slice(-SCROLLBACK_LIMIT);
+
+    _appendLog(this.tid, text);
+  }
+
+  write(text) {
+    if (this._dead || !this._proc) return;
+    try { this._proc.stdin.write(text); } catch (_) {}
+  }
+
+  resize(cols, rows) { /* no-op for spawn */ }
+
+  snapshot()        { return { data: this.history, cursor: this.history.length }; }
+  readFrom(cursor)  { return { data: this.history.slice(cursor), cursor: this.history.length }; }
+  readLog()         { return this.logText || `(Terminal ${this.tid} has no output yet)`; }
+  alive()           { return !this._dead; }
+
+  kill() {
+    if (this._dead) return;
+    try { this._proc && this._proc.kill(); } catch (_) {}
+    this._dead = true;
+  }
 }
 
-// ── Log file helpers ──────────────────────────────────────────
-function _logPath(tid) {
-  return path.join(LOGS_DIR, `terminal_${tid}.log`);
-}
-function _writeLog(tid, text) {
-  try {
-    fs.writeFileSync(_logPath(tid), _stripAnsi(text), { encoding: 'utf8' });
-  } catch (_) {}
-}
-function _appendLog(tid, text) {
-  try {
-    fs.appendFileSync(_logPath(tid), _stripAnsi(text), { encoding: 'utf8' });
-  } catch (_) {}
+// ── Session factory ───────────────────────────────────────────
+function _createSession(tid) {
+  if (pty) {
+    try {
+      return new PtySession(tid);
+    } catch (e) {
+      console.warn(`[ptyManager] PtySession failed for tid=${tid}: ${e.message} — using fallback.`);
+    }
+  }
+  return new SpawnSession(tid);
 }
 
 // ── Public API ────────────────────────────────────────────────
 
-/**
- * Get or create terminal session by tid (1-9).
- */
 function getOrCreate(tid = 1) {
   let sess = _terminals.get(tid);
   if (sess && sess.alive()) return sess;
-  // Dead or missing — create fresh
-  sess = new PtySession(tid);
+  sess = _createSession(tid);
   _terminals.set(tid, sess);
   ptyEvents.emit('opened', { tid, name: sess.name });
   return sess;
 }
 
-/**
- * Get existing session (null if not alive).
- */
 function getSession(tid = 1) {
   const sess = _terminals.get(tid);
   if (!sess || !sess.alive()) return null;
   return sess;
 }
 
-/**
- * List all alive terminal IDs.
- */
 function listTerminals() {
   const result = [];
   for (const [tid, sess] of _terminals) {
@@ -169,9 +295,6 @@ function listTerminals() {
   return result.sort((a, b) => a.tid - b.tid);
 }
 
-/**
- * Kill a terminal by tid.
- */
 function killTerminal(tid) {
   const sess = _terminals.get(tid);
   if (sess) {
@@ -181,19 +304,13 @@ function killTerminal(tid) {
   }
 }
 
-/**
- * Kill all terminals.
- */
 function killAll() {
-  for (const [tid, sess] of _terminals) {
+  for (const [, sess] of _terminals) {
     try { sess.kill(); } catch (_) {}
   }
   _terminals.clear();
 }
 
-/**
- * Map of tid → 'alive' | 'dead'
- */
 function getTerminalMap() {
   const result = {};
   for (const [tid, sess] of _terminals) {
@@ -202,30 +319,20 @@ function getTerminalMap() {
   return result;
 }
 
-/**
- * Run a command in a terminal (AI <trm> tag handler).
- * Returns a result object with output for AI feedback.
- */
 async function runCommand(cmd, tid = 1) {
   const sess = getOrCreate(tid);
 
-  // Log to AI log
   sess.logText += `$ ${cmd}\n`;
   _appendLog(tid, `$ ${cmd}\n`);
 
-  // Send command to PTY
   sess.write(cmd + (IS_WINDOWS ? '\r\n' : '\n'));
 
-  // Wait a bit to capture output
   const isInteractive = _looksInteractive(cmd);
   const waitMs = isInteractive ? 2500 : 1200;
-
   await _sleep(waitMs);
 
-  // Read recent log output
   const logSnapshot = sess.logText;
   const lines = logSnapshot.split('\n');
-  // Find the command line and grab output after it
   let cmdIdx = -1;
   for (let i = lines.length - 1; i >= 0; i--) {
     if (lines[i].includes(`$ ${cmd}`)) { cmdIdx = i; break; }
@@ -234,7 +341,6 @@ async function runCommand(cmd, tid = 1) {
   if (cmdIdx >= 0) {
     output = lines.slice(cmdIdx + 1).join('\n').trim();
   } else {
-    // fallback: last 50 lines
     output = lines.slice(-50).join('\n').trim();
   }
 
@@ -247,18 +353,15 @@ async function runCommand(cmd, tid = 1) {
     terminal_id:    tid,
     command:        cmd,
     output,
-    exit_code:      0,       // PTY doesn't give us exit code easily; assume 0
+    exit_code:      0,
     is_interactive: isInteractive,
+    mode:           sess._type || 'unknown',
   };
 }
 
-/**
- * Read full AI log for a terminal (for <trmN_read> tags).
- */
 function readTerminalLog(tid = 1) {
   const sess = _terminals.get(tid);
   if (sess) return sess.readLog();
-  // Try file log
   const logFile = _logPath(tid);
   if (fs.existsSync(logFile)) {
     const txt = fs.readFileSync(logFile, 'utf8');
