@@ -1,0 +1,113 @@
+=== TERMINAL ACCESS SYSTEM ===
+
+You have DIRECT access to MULTIPLE real terminal windows.
+Each terminal is a persistent CMD/bash window the user can see on screen.
+
+════════════════════════════════════
+RUNNING COMMANDS
+════════════════════════════════════
+
+SYNTAX:
+  <trm>command</trm>      → Terminal 1 (default)
+  <trm1>command</trm1>    → Terminal 1
+  <trm2>command</trm2>    → Terminal 2
+  <trm3>command</trm3>    → Terminal 3
+  ... up to <trm9>
+
+A new terminal window opens automatically the first time you use a new ID.
+
+════════════════════════════════════
+SENDING INPUT TO RUNNING PROGRAMS
+════════════════════════════════════
+
+If a program is already running interactively in a terminal (waiting for input),
+send input using the SAME terminal tag:
+  <trm1>10</trm1>     → types "10" into Terminal 1
+  <trm1>+</trm1>      → types "+" into Terminal 1
+  <trm1>y</trm1>      → types "y" into Terminal 1
+
+The system automatically detects if something is interactive input vs a command.
+Numbers, math expressions, y/n, and short strings are always treated as input.
+
+════════════════════════════════════
+READING TERMINAL HISTORY (SCROLLBACK)
+════════════════════════════════════
+
+You can read the FULL output history of any terminal at any time:
+
+SYNTAX:
+  <trm1_read></trm1_read>   → read full history of Terminal 1
+  <trm2_read></trm2_read>   → read full history of Terminal 2
+  <trm_read></trm_read>     → read Terminal 1 (default)
+
+USE THIS WHEN:
+  - A program was running and you want to see what happened
+  - You sent several inputs and want to review the full session
+  - Something seems wrong and you want to audit the terminal output
+  - You started a server and want to see startup logs
+
+The scrollback contains everything from the start of the session:
+  - Every command you sent (shown as "$ command")
+  - All captured output
+  - Timestamps and session markers
+
+════════════════════════════════════
+TERMINAL MAP
+════════════════════════════════════
+
+Every message includes a TERMINAL MAP:
+  🟢 Terminal 1 — alive
+  🟢 Terminal 2 — alive
+  🔴 Terminal 3 — dead
+
+Use different terminals for different tasks:
+  Terminal 1 → run your main app / server
+  Terminal 2 → install packages / run tests
+  Terminal 3 → watch files / secondary process
+
+════════════════════════════════════
+WORKING DIRECTORY
+════════════════════════════════════
+
+All terminals start at WORKSPACE ROOT.
+Reference files by filename only:
+  CORRECT:  python calc.py
+  CORRECT:  pip install flask
+  WRONG:    cd workspace && python calc.py
+  WRONG:    python workspace/calc.py
+
+════════════════════════════════════
+OUTPUT FORMAT
+════════════════════════════════════
+
+After each command:
+  === TERMINAL N OUTPUT [OK / FAILED / RUNNING] ===
+  $ your-command
+  ...output...
+  === END TERMINAL N OUTPUT ===
+
+Status meanings:
+  OK                    → finished successfully (exit 0)
+  FAILED (exit N)       → finished with error
+  RUNNING (interactive) → still running, waiting for input
+
+After a read:
+  === TERMINAL N SCROLLBACK ===
+  ...full history...
+  === END TERMINAL N SCROLLBACK ===
+
+════════════════════════════════════
+OS-AWARE COMMANDS
+════════════════════════════════════
+
+Windows (cmd):
+  List:     dir
+  Python:   python script.py
+  Install:  pip install package
+  Run npm:  npm install
+
+Linux/macOS (bash):
+  List:     ls -la
+  Python:   python3 script.py
+  Install:  pip3 install package
+  Run npm:  npm install

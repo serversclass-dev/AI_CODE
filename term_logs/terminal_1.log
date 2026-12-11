@@ -1,0 +1,3981 @@
+=== Terminal 1 opened at 11:54:19 AM ===
+$ npm install
+[?9001h[?1004h[?25l
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[?25h[?25lWindows PowerShell 5.1
+Copyright (C) Microsoft Corporation. Tous droits réservés.[?25hPS K:\runx-agent\workspace\code ai\workspace\code-ai-node\workspace> [?25lnpm install[?25h\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-[?25lWindows PowerShell 5.1
+Copyright (C) Microsoft Corporation. Tous droits réservés.
+
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\workspace> npm install
+
+-
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[?25h[?25lWindows PowerShell 5.1
+Copyright (C) Microsoft Corporation. Tous droits réservés. 
+
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\workspace> npm install
+-
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[?25h\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\npm warn deprecated next@15.1.0: This version has a security vulnerability. Please upgrade to a patched version. See https://nextjs.org/blog/CVE-2025-66478 for more details.
+\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\
+added 55 packages, and audited 62 packages in 2m
+
+11 packages are looking for funding
+  run `npm fund` for details
+|[?25l
+3 vulnerabilities (2 high, 1 critical)To address all issues, run:
+  npm audit fix --forceRun `npm audit` for details.
+[?25hPS K:\runx-agent\workspace\code ai\workspace\code-ai-node\workspace> [?25l
+>> [?25h[?25lWindows PowerShell 5.1
+Copyright (C) Microsoft Corporation. Tous droits réservés. 
+
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\workspace> npm install
+npm warn deprecated next@15.1.0: This version has a security vulnerability. Please upgrade to a patched version. See https://nextjs.org/blog/CVE-2025-66478 for more details.    
+
+added 55 packages, and audited 62 packages in 2m
+
+11 packages are looking for funding
+  run `npm fund` for details
+
+3 vulnerabilities (2 high, 1 critical)
+
+To address all issues, run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\workspace>
+>>
+[?25h[?25lWindows PowerShell 5.1
+Copyright (C) Microsoft Corporation. Tous droits réservés. 
+
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\workspace> npm install
+npm warn deprecated next@15.1.0: This version has a security vulnerability. Please upgrade to a patched version. See https://nextjs.org/blog/CVE-2025-66478 for more details.    
+
+added 55 packages, and audited 62 packages in 2m
+
+11 packages are looking for funding
+  run `npm fund` for details
+
+3 vulnerabilities (2 high, 1 critical)
+
+To address all issues, run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\workspace>
+>>
+[?25h$ npm run dev
+[?25lnpm run d
+>> [?25h[?25lnpm run dev
+>> 
+[?25h
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+[?25lRun `npm audit` for details.
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\workspace> npm run dev
+>>
+
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+[?25h ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000       
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)        
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)       
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000        
+   - Network:      http://172.20.10.8:3000      
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)       
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)      
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000       
+   - Network:      http://172.20.10.8:3000     
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)      
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)     
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000      
+   - Network:      http://172.20.10.8:3000    
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)     
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)    
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000      
+   - Network:      http://172.20.10.8:3000    
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)     
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)    
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000      
+   - Network:      http://172.20.10.8:3000    
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)     
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)    
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000      
+   - Network:      http://172.20.10.8:3000    
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)     
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)    
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000    
+   - Network:      http://172.20.10.8:3000  
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)   
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)  
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000  
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)       
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules) 
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)        
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)        
+ GET /login 200 in 603ms
+[?25h[?25l
+> reui-auth-pages@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000  
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)       
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules) 
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)        
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)        
+ GET /login 200 in 603ms
+[?25h[?25l> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000 
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)      
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)       
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)       
+ GET /login 200 in 603ms
+[?25h[?25l> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000 
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)      
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)       
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)       
+ GET /login 200 in 603ms
+[?25h[?25l> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000 
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)      
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)       
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)       
+ GET /login 200 in 603ms
+[?25h[?25l
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)     
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)      
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)      
+ GET /login 200 in 603ms
+[?25h[?25l
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)     
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)      
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)      
+ GET /login 200 in 603ms
+[?25h[?25l   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)    
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)     
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)     
+ GET /login 200 in 603ms
+[?25h[?25l   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)    
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)     
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)     
+ GET /login 200 in 603ms
+[?25h[?25l   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)   
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)    
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)    
+ GET /login 200 in 603ms
+[?25h[?25l   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)   
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)    
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)    
+ GET /login 200 in 603ms
+[?25h[?25l   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)  
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)   
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)   
+ GET /login 200 in 603ms
+[?25h[?25l   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules) 
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)  
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)  
+ GET /login 200 in 603ms
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms        
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms        
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms        
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms       
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms        
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms        
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms       
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms        
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms        
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms       
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms        
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...        
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms       
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms      
+ GET /login 200 in 24ms        
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms        
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms       
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...        
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms       
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms      
+ GET /login 200 in 24ms        
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms        
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms       
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms        
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms       
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms        
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms        
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)  
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)   
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)   
+ GET /login 200 in 603ms
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)     
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)      
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)      
+ GET /login 200 in 603ms
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)       
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules) 
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)        
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)        
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000  
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)   
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)  
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000    
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)     
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)    
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000     
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)      
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)     
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000      
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)       
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)      
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000        
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)        
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h[?25l   - Network:      http://172.20.10.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (586 modules)
+ GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+
+
+
+
+
+
+[?25h ✓ Compiled in 691ms (1492 modules)
+ GET /login 200 in 95ms
+ GET /login 200 in 220ms
+ GET /signup 200 in 24ms
+ ✓ Compiled in 695ms (1492 modules)
+ GET /signup 200 in 138ms
+ GET /login 200 in 23ms
+ GET /login 200 in 237ms
+ GET /signup 200 in 17ms
+ GET /login 200 in 13ms
+ ✓ Compiled in 672ms (1492 modules)
+ GET /login 200 in 97ms
+[?25l GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+ ✓ Compiled in 691ms (1492 modules)
+ GET /login 200 in 95ms
+ GET /login 200 in 220ms
+ GET /signup 200 in 24ms
+ ✓ Compiled in 695ms (1492 modules)
+ GET /signup 200 in 138ms
+ GET /login 200 in 23ms
+ GET /login 200 in 237ms
+ GET /signup 200 in 17ms
+ GET /login 200 in 13ms
+ ✓ Compiled in 672ms (1492 modules)
+ GET /login 200 in 97ms
+[?25h[?25l GET / 307 in 4070ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+ ✓ Compiled in 691ms (1492 modules)
+ GET /login 200 in 95ms
+ GET /login 200 in 220ms
+ GET /signup 200 in 24ms
+ ✓ Compiled in 695ms (1492 modules)
+ GET /signup 200 in 138ms
+ GET /login 200 in 23ms
+ GET /login 200 in 237ms
+ GET /signup 200 in 17ms
+ GET /login 200 in 13ms
+ ✓ Compiled in 672ms (1492 modules)
+ GET /login 200 in 97ms
+[?25h ✓ Compiled in 791ms (1492 modules)
+ GET /login 200 in 118ms
+[?25l ✓ Compiled /login in 766ms (616 modules)
+ GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+ ✓ Compiled in 691ms (1492 modules)
+ GET /login 200 in 95ms
+ GET /login 200 in 220ms
+ GET /signup 200 in 24ms
+ ✓ Compiled in 695ms (1492 modules)
+ GET /signup 200 in 138ms
+ GET /login 200 in 23ms
+ GET /login 200 in 237ms
+ GET /signup 200 in 17ms
+ GET /login 200 in 13ms
+ ✓ Compiled in 672ms (1492 modules)
+ GET /login 200 in 97ms
+ ✓ Compiled in 791ms (1492 modules)
+ GET /login 200 in 118ms
+[?25h GET /login 200 in 198ms
+[?25l GET /login 200 in 953ms
+ ✓ Compiled /signup in 362ms (609 modules)
+ GET /signup 200 in 475ms
+ GET /login 200 in 24ms
+ ✓ Compiled in 262ms (300 modules)
+ GET /login 200 in 49ms
+ ✓ Compiled in 3.7s (1492 modules)
+ GET /login 200 in 603ms
+ ✓ Compiled in 691ms (1492 modules)
+ GET /login 200 in 95ms
+ GET /login 200 in 220ms
+ GET /signup 200 in 24ms
+ ✓ Compiled in 695ms (1492 modules)
+ GET /signup 200 in 138ms
+ GET /login 200 in 23ms
+ GET /login 200 in 237ms
+ GET /signup 200 in 17ms
+ GET /login 200 in 13ms
+ ✓ Compiled in 672ms (1492 modules)
+ GET /login 200 in 97ms
+ ✓ Compiled in 791ms (1492 modules)
+ GET /login 200 in 118ms
+ GET /login 200 in 198ms
+[?25h ✓ Compiled in 325ms (743 modules)
+ GET /login 200 in 23ms
+ GET /login 200 in 31ms
+ ○ Compiling / ...
+ ✓ Compiled / in 665ms (1484 modules)
+ GET /login 200 in 236ms
+ GET / 200 in 937ms
+ GET /signup 200 in 43ms
+ GET / 200 in 51ms
+ GET / 200 in 41ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 626ms (1488 modules)
+ GET /contact 404 in 709ms
+ GET / 200 in 161ms
+ GET /work 404 in 19ms
+ GET / 200 in 35ms
+ ✓ Compiled in 332ms (744 modules)
+ GET / 200 in 30ms
+ ✓ Compiled in 666ms (1498 modules)
+ GET / 200 in 110ms
+ ✓ Compiled in 895ms (1498 modules)
+ GET / 200 in 129ms
+ GET / 200 in 185ms
+ GET /signup 200 in 26ms
+ GET / 200 in 65ms
+ GET / 200 in 55ms
+ ✓ Compiled in 1087ms (1498 modules)
+ GET / 200 in 107ms
+ GET /signup 200 in 34ms
+ GET /login 200 in 16ms
+ ✓ Compiled in 704ms (1498 modules)
+ GET /login 200 in 88ms
+ ✓ Compiled in 329ms (744 modules)
+ GET /signup 200 in 29ms
+[?25l ✓ Compiled /_not-found in 626ms (1488 modules)
+ GET /contact 404 in 709ms
+ GET / 200 in 161ms
+ GET /work 404 in 19ms
+ GET / 200 in 35ms
+ ✓ Compiled in 332ms (744 modules)
+ GET / 200 in 30ms
+ ✓ Compiled in 666ms (1498 modules)
+ GET / 200 in 110ms
+ ✓ Compiled in 895ms (1498 modules)
+ GET / 200 in 129ms
+ GET / 200 in 185ms
+ GET /signup 200 in 26ms
+ GET / 200 in 65ms
+ GET / 200 in 55ms
+ ✓ Compiled in 1087ms (1498 modules)
+ GET / 200 in 107ms
+ GET /signup 200 in 34ms
+ GET /login 200 in 16ms
+ ✓ Compiled in 704ms (1498 modules)
+ GET /login 200 in 88ms
+ ✓ Compiled in 329ms (744 modules)
+ GET /signup 200 in 29ms
+[?25h[?25l ✓ Compiled /_not-found in 626ms (1488 modules)
+ GET /contact 404 in 709ms
+ GET / 200 in 161ms
+ GET /work 404 in 19ms
+ GET / 200 in 35ms
+ ✓ Compiled in 332ms (744 modules)
+ GET / 200 in 30ms
+ ✓ Compiled in 666ms (1498 modules)
+ GET / 200 in 110ms
+ ✓ Compiled in 895ms (1498 modules)
+ GET / 200 in 129ms
+ GET / 200 in 185ms
+ GET /signup 200 in 26ms
+ GET / 200 in 65ms
+ GET / 200 in 55ms
+ ✓ Compiled in 1087ms (1498 modules)
+ GET / 200 in 107ms
+ GET /signup 200 in 34ms
+ GET /login 200 in 16ms
+ ✓ Compiled in 704ms (1498 modules)
+ GET /login 200 in 88ms
+ ✓ Compiled in 329ms (744 modules)
+ GET /signup 200 in 29ms
+[?25h ✓ Compiled in 1090ms (1508 modules)
+ GET /signup 200 in 99ms
+ GET / 200 in 153ms
+ GET / 200 in 32ms
+ GET /signup 200 in 32ms
+ ✓ Compiled in 671ms (1508 modules)
+ GET /signup 200 in 112ms
+ ✓ Compiled in 204ms (749 modules)
+ GET /signup 200 in 25ms
+ ✓ Compiled in 771ms (1510 modules)
+ GET /signup 200 in 88ms
+ GET /signup 200 in 185ms
+ GET / 200 in 88ms
+ GET / 200 in 31ms
+ GET /signup 200 in 15ms
+ GET /login 200 in 41ms
+ GET / 200 in 40ms
+ GET / 200 in 33ms
+ ✓ Compiled in 769ms (1510 modules)
+ GET / 200 in 120ms
+ ✓ Compiled in 1303ms (1543 modules)
+ GET / 200 in 149ms
+ GET /signup 200 in 21ms
+ ✓ Compiled in 861ms (1510 modules)
+ GET /signup 200 in 140ms
+ GET / 200 in 23ms
+ GET / 200 in 124ms
+ ✓ Compiled in 700ms (1510 modules)
+ GET / 200 in 93ms
+ ✓ Compiled in 157ms (750 modules)
+ GET / 200 in 22ms
+ ✓ Compiled in 610ms (1513 modules)
+ GET / 200 in 58ms
+ GET / 200 in 114ms
+ GET /signup 200 in 62ms
+ GET / 200 in 18ms
+$ exit
+[?25l GET / 200 in 31ms
+ GET /signup 200 in 15ms
+ GET /login 200 in 41ms
+ GET / 200 in 40ms
+ GET / 200 in 33ms
+ ✓ Compiled in 769ms (1510 modules)
+ GET / 200 in 120ms
+ ✓ Compiled in 1303ms (1543 modules)
+ GET / 200 in 149ms
+ GET /signup 200 in 21ms
+ ✓ Compiled in 861ms (1510 modules)
+ GET /signup 200 in 140ms
+ GET / 200 in 23ms
+ GET / 200 in 124ms
+ ✓ Compiled in 700ms (1510 modules)
+ GET / 200 in 93ms
+ ✓ Compiled in 157ms (750 modules)
+ GET / 200 in 22ms
+ ✓ Compiled in 610ms (1513 modules)
+ GET / 200 in 58ms
+ GET / 200 in 114ms
+ GET /signup 200 in 62ms
+ GET / 200 in 18ms
+[?25hPS K:\runx-agent\workspace\code ai\workspace\code-
+-ai-node\workspace>[?25l
+>>[?25h
+[?25l GET /login 200 in 41ms
+ GET / 200 in 40ms
+ GET / 200 in 33ms
+ ✓ Compiled in 769ms (1510 modules)
+ GET / 200 in 120ms
+ ✓ Compiled in 1303ms (1543 modules)
+ GET / 200 in 149ms
+ GET /signup 200 in 21ms
+ ✓ Compiled in 861ms (1510 modules)
+ GET /signup 200 in 140ms
+ GET / 200 in 23ms
+ GET / 200 in 124ms
+ ✓ Compiled in 700ms (1510 modules)
+ GET / 200 in 93ms
+ ✓ Compiled in 157ms (750 modules)
+ GET / 200 in 22ms
+ ✓ Compiled in 610ms (1513 modules)
+ GET / 200 in 58ms
+ GET / 200 in 114ms
+ GET /signup 200 in 62ms
+ GET / 200 in 18ms
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\workspace>
+>>[?25h[?25l GET /login 200 in 41ms
+ GET / 200 in 40ms
+ GET / 200 in 33ms
+ ✓ Compiled in 769ms (1510 modules)
+ GET / 200 in 120ms
+ ✓ Compiled in 1303ms (1543 modules)
+ GET / 200 in 149ms
+ GET /signup 200 in 21ms
+ ✓ Compiled in 861ms (1510 modules)
+ GET /signup 200 in 140ms
+ GET / 200 in 23ms
+ GET / 200 in 124ms
+ ✓ Compiled in 700ms (1510 modules)
+ GET / 200 in 93ms
+ ✓ Compiled in 157ms (750 modules)
+ GET / 200 in 22ms
+ ✓ Compiled in 610ms (1513 modules)
+ GET / 200 in 58ms
+ GET / 200 in 114ms
+ GET /signup 200 in 62ms
+ GET / 200 in 18ms
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\workspace>
+>>[?25h[?25lc
+>> [?25h[?25lcl
+>> [?25h[?25lcle
+>> [?25h[?25lclea
+>> [?25h[?25lclear
+>> [?25h[?25l[?25h
+[?25l[?25h[?25l
+
+  
+
+  
+
+
+  
+
+
+
+  
+
+  
+
+  
+
+
+
+
+
+
+
+[?25h[?25lPS K:\runx-agent\workspace\code ai\workspace\code-ai-node\workspace>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[?25h[?25lPS K:\runx-agent\workspace\code ai\workspace\code-ai-node\workspace>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[?25h$ python -c "import urllib.request, os; os.makedirs('coffee_imgs', exist_ok=True); imgs = [('hero', 'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1800&q=90&fit=crop'), ('beans', 'https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=1200&q=85&fit=crop'), ('cup', 'https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1200&q=85&fit=crop'), ('pour', 'https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=1200&q=85&fit=crop'), ('shop', 'https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1200&q=85&fit=crop'), ('origin', 'https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=1200&q=85&fit=crop'), ('avatar1', 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=120&h=120&q=85&fit=crop&crop=face'), ('avatar2', 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=120&h=120&q=85&fit=crop&crop=face'), ('avatar3', 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&h=120&q=85&fit=crop&crop=face')]; [urllib.request.urlretrieve(u, f'coffee_imgs/{n}.jpg') and print(f'OK {n}') for n,u in imgs]; print('ALL DONE')"
+[?25lp[?25h[?25l> python -c "import [?25h[?25lpython -c "import urllib.request, o[?25h[?25lpython -c "import urllib.request, os; os.makedirs('coffee_imgs', exist_ok=True); imgs = [('hero', 'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1800&q=90&fit=crop'), ('beans', 'https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=1200&q=85&fit=crop'), ('cu[?25h[?25lpython -c "import urllib.request, os; os.makedirs('coffee_imgs', exist_ok=True); imgs = [('hero', 'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1800&q=90&fit=crop'), ('beans', 'https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=1200&q=85&fit=crop'), ('cup', 'https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1200&q=85&fit=crop'), ('pour', 'https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=1200&q=85&fit=crop'), ('shop', 'https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1200&q=85&fit=crop'), ('origin', 'https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=1200&q=85&fit=crop'), ('avatar1', 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=120&h=120&q=85&fit=crop&crop=face'), ('avatar2', 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=120&h=120&q=85&fit=crop&crop=face'), ('avatar3', 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&h=120&q=85&fit=crop&crop=face')]; [urllib.request.urlretrieve(u, f'coffee_imgs/{n}.jpg') and print(f'OK {n}') for n,u in imgs]; print('ALL DONE'[?25h[?25l> python -c "import urllib.request, os; os.makedirs('coffee_imgs', exist_ok=True); imgs = [('hero', 'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1800&q=90&fit=crop'), ('beans', 'https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=1200&q=85&fit=crop'), ('cup', 'https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1200&q=85&fit=crop'), ('pour', 'https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=1200&q=85&fit=crop'), ('shop', 'https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1200&q=85&fit=crop'), ('origin', 'https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=1200&q=85&fit=crop'), ('avatar1', 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=120&h=120&q=85&fit=crop&crop=face'), ('avatar2', 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=120&h=120&q=85&fit=crop&crop=face'), ('avatar3', 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&h=120&q=85&fit=crop&crop=face')]; [urllib.request.urlretrieve(u, f'coffee_imgs/{n}.jpg') and print(f'OK {n}') for n,u in imgs]; print('ALL DONE')"[?25h
+OK hero
+OK beans
+OK cup
+OK pour
+OK shop
+OK origin
+OK avatar1
+OK avatar2
+OK avatar3
+ALL DONE
+PS K:\runx-agent\workspace\code ai\workspace\code-
+-ai-node\workspace>[?25l
+>>[?25h$ python gen_audio.py
+[?25lpython gen_audio.py
+>> [?25h
+DONE 2646044 bytes
+PS K:\runx-agent\workspace\code ai\workspace\code-
+-ai-node\workspace>[?25l
+>>[?25h$ pip install selenium webdriver-manager
+[?25lpip install selenium webdriver-m  
+pip install selenium webdriver-manager
+>>[?25h
+[?25l), ('avatar3', 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&h=120&q=85&fit=crop&crop=face')]; [urllib.request.urlretrieve(u, f'coffee_imgs/{n}.jpg') and print(f'OK {n}') for n,u in imgs]; print('ALL DONE')"
+OK hero
+OK beans
+OK cup
+OK pour
+OK shop
+OK origin
+OK avatar1
+OK avatar2
+OK avatar3
+ALL DONE
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\workspace> python gen_audio.py
+>>
+DONE 2646044 bytes
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\workspace> pip install selenium webdriver-manager
+>>
+
+
+
+[?25h[?25l), ('avatar3', 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&h=120&q=85&fit=crop&crop=face')]; [urllib.request.urlretrieve(u, f'coffee_imgs/{n}.jpg') and print(f'OK {n}') for n,u in imgs]; print('ALL DONE')"
+OK hero
+OK beans
+OK cup
+OK pour
+OK shop
+OK origin
+OK avatar1
+OK avatar2
+OK avatar3
+ALL DONE
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\workspace> python gen_audio.py
+>>
+DONE 2646044 bytes
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\workspace> pip install selenium webdriver-manager
+>>
+
+
+
+[?25h[?25l), ('avatar3', 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&h=120&q=85&fit=crop&crop=face')]; [urllib.request.urlretrieve(u, f'coffee_imgs/{n}.jpg') and print(f'OK {n}') for n,u in imgs]; print('ALL DONE')"       
+OK hero
+OK beans
+OK cup
+OK pour
+OK shop
+OK origin
+OK avatar1
+OK avatar2
+OK avatar3
+ALL DONE
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\workspace> python gen_audio.py
+>>
+DONE 2646044 bytes
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\workspace> pip install selenium webdriver-manager
+>>
+
+
+[?25hRequirement already satisfied: selenium in C:\Users\dell\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (4.47.0)
+Requirement already satisfied: webdriver-manager in C:\User
+rs\dell\AppData\Local\Python\pythoncore-3.14-64\Lib\site-pac
+ckages (4.1.2)
+Requirement already satisfied: certifi>=2026.2.25 in C:\Use
+ers\dell\AppData\Local\Python\pythoncore-3.14-64\Lib\site-pa
+ackages (from selenium) (2026.10.23)
+Requirement already satisfied: trio<1.0,>=0.31.0 in C:\User
+rs\dell\AppData\Local\Python\pythoncore-3.14-64\Lib\site-pac
+ckages (from selenium) (0.34.0)
+Requirement already satisfied: trio-websocket<1.0,>=0.12.2 
+ in C:\Users\dell\AppData\Local\Python\pythoncore-3.14-64\Li
+ib\site-packages (from selenium) (0.12.2)
+Requirement already satisfied: typing_extensions<5.0,>=4.15
+5.0 in C:\Users\dell\AppData\Local\Python\pythoncore-3.14-64
+4\Lib\site-packages (from selenium) (4.16.0)
+Requirement already satisfied: urllib3<3.0,>=2.6.3 in C:\Us
+sers\dell\AppData\Local\Python\pythoncore-3.14-64\Lib\site-p
+packages (from urllib3[socks]<3.0,>=2.6.3->selenium) (2.8.0)
+Requirement already satisfied: websocket-client<2.0,>=1.8.0
+0 in C:\Users\dell\AppData\Local\Python\pythoncore-3.14-64\L
+Lib\site-packages (from selenium) (1.9.0)
+Requirement already satisfied: attrs>=23.2.0 in C:\Users\de
+ell\AppData\Local\Python\pythoncore-3.14-64\Lib\site-package
+es (from trio<1.0,>=0.31.0->selenium) (26.1.0)
+Requirement already satisfied: sortedcontainers in C:\Users
+s\dell\AppData\Local\Python\pythoncore-3.14-64\Lib\site-pack
+kages (from trio<1.0,>=0.31.0->selenium) (2.4.0)
+Requirement already satisfied: idna in C:\Users\dell\AppDat
+ta\Local\Python\pythoncore-3.14-64\Lib\site-packages (from t
+trio<1.0,>=0.31.0->selenium) (3.20)
+Requirement already satisfied: outcome in C:\Users\dell\App
+pData\Local\Python\pythoncore-3.14-64\Lib\site-packages (fro
+om trio<1.0,>=0.31.0->selenium) (1.3.0.post0)
+Requirement already satisfied: sniffio>=1.3.0 in C:\Users\d
+dell\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packag
+ges (from trio<1.0,>=0.31.0->selenium) (1.3.1)
+Requirement already satisfied: cffi>=1.14 in C:\Users\dell\
+\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (
+(from trio<1.0,>=0.31.0->selenium) (2.1.1)
+Requirement already satisfied: wsproto>=0.14 in C:\Users\de
+ell\AppData\Local\Python\pythoncore-3.14-64\Lib\site-package
+es (from trio-websocket<1.0,>=0.12.2->selenium) (1.3.2)     
+Requirement already satisfied: pysocks!=1.5.7,<2.0,>=1.5.6 
+ in C:\Users\dell\AppData\Local\Python\pythoncore-3.14-64\Li
+ib\site-packages (from urllib3[socks]<3.0,>=2.6.3->selenium)
+) (1.7.1)
+Requirement already satisfied: requests in C:\Users\dell\Ap
+ppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (fr
+rom webdriver-manager) (2.34.2)
+Requirement already satisfied: python-dotenv in C:\Users\de
+ell\AppData\Local\Python\pythoncore-3.14-64\Lib\site-package
+es (from webdriver-manager) (1.0.0)
+Requirement already satisfied: packaging in C:\Users\dell\A
+AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (f
+from webdriver-manager) (26.2)
+Requirement already satisfied: pycparser in C:\Users\dell\A
+AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (f
+from cffi>=1.14->trio<1.0,>=0.31.0->selenium) (3.0)
+Requirement already satisfied: h11<1,>=0.16.0 in C:\Users\d
+dell\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packag
+ges (from wsproto>=0.14->trio-websocket<1.0,>=0.12.2->seleni
+ium) (0.16.0)
+Requirement already satisfied: charset_normalizer<4,>=2 in 
+ C:\Users\dell\AppData\Local\Python\pythoncore-3.14-64\Lib\s
+site-packages (from requests->webdriver-manager) (3.5.2)    
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\w
+workspace>[?25l
+>>[?25h$ python get_music.py
+[?25lpython get_music.py
+>> [?25h
+Opening Mixkit...
+Found 0 mp3 links
+Regex found 75 mp3 urls: ['https://assets.mixkit.co/music/1
+127/127.mp3', 'https://assets.mixkit.co/music/184/184.mp3', 
+ 'https://assets.mixkit.co/music/148/148.mp3']
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\w
+workspace>[?25l
+>>[?25h[?25lRequirement already satisfied: packaging in C:\Users\dell\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from webdriver-manager) (26.2)
+Requirement already satisfied: pycparser in C:\Users\dell\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from cffi>=1.14->trio<1.0,>=0.31.0->selenium) (3.0)
+Requirement already satisfied: h11<1,>=0.16.0 in C:\Users\dell\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from wsproto>=0.14->trio-websocket<1.0,>=0.12.2->selenium) (0.16.0)
+Requirement already satisfied: charset_normalizer<4,>=2 in C:\Users\dell\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from requests->webdriver-manager) (3.5.2)    
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\workspace> python get_music.py
+>>
+Opening Mixkit...
+Found 0 mp3 links
+Regex found 75 mp3 urls: ['https://assets.mixkit.co/music/127/127.mp3', 'https://assets.mixkit.co/music/184/184.mp3', 'https://assets.mixkit.co/music/148/148.mp3']
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\workspace>
+>>[?25h[?25lRequirement already satisfied: packaging in C:\Users\dell\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from webdriver-manager) (26.2)
+Requirement already satisfied: pycparser in C:\Users\dell\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from cffi>=1.14->trio<1.0,>=0.31.0->selenium) (3.0)
+Requirement already satisfied: h11<1,>=0.16.0 in C:\Users\dell\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from wsproto>=0.14->trio-websocket<1.0,>=0.12.2->selenium) (0.16.0)
+Requirement already satisfied: charset_normalizer<4,>=2 in C:\Users\dell\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from requests->webdriver-manager) (3.5.2)    
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\workspace> python get_music.py
+>>
+Opening Mixkit...
+Found 0 mp3 links
+Regex found 75 mp3 urls: ['https://assets.mixkit.co/music/127/127.mp3', 'https://assets.mixkit.co/music/184/184.mp3', 'https://assets.mixkit.co/music/148/148.mp3']
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\workspace>
+>>[?25h$ python -c "import requests; url='https://assets.mixkit.co/music/127/127.mp3'; r=requests.get(url,headers={'User-Agent':'Mozilla/5.0','Referer':'https://mixkit.co/'},timeout=30); open('real_ambient.mp3','wb').write(r.content); print('DONE',len(r.content),'bytes')"
+[?25lp
+>> [?25h[?25l> python -c "import requests; url='https://assets.mixkit.co/music/127/127.mp3'; r=requests.get(url,headers={'U
+User-Agent':'Mozilla/5.0','Referer':'https://mixkit.co/'},ti
+imeout=30); open('real_ambient.mp3','wb').write(r.content); 
+ print('DONE',len(r.content)
+> python -c "import requests; url='https://assets.mixkit.co/music/127/127.mp3'; r=requests.get(url,headers={'User-Agent':'Mozilla/5.0','Referer':'https://mixkit.co/'},timeout=30); open('real_ambient.mp3','wb').write(r.content); print('DONE',len(r.content),'bytes')"
+>>[?25h
+DONE 4280902 bytes
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\w
+workspace>[?25l
+>>[?25h[?25les (from wsproto>=0.14->trio-websocket<1.0,>=0.12.2->selenium) (0.16.0)
+Requirement already satisfied: charset_normalizer<4,>=2 in C:\Users\dell\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from requests->webdriver-manager) (3.5.2)    
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\workspace> python get_music.py
+>>
+Opening Mixkit...
+Found 0 mp3 links
+Regex found 75 mp3 urls: ['https://assets.mixkit.co/music/127/127.mp3', 'https://assets.mixkit.co/music/184/184.mp3', 'https://assets.mixkit.co/music/148/148.mp3']
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\workspace> python -c "import requests; url='https://assets.mixkit.co/music/127/127.mp3'; r=requests.get(url,headers={'User-Agent':'Mozilla/5.0','Referer':'https://mixkit.co/'},timeout=30); open('real_ambient.mp3','wb').write(r.content); print('DONE',len(r.content),'bytes')"
+>>
+DONE 4280902 bytes
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\workspace>
+>>[?25h$ python --version
+[?25lpython --version
+>> [?25h
+Python 3.14.3
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\w
+workspace>[?25l
+>>[?25h$ python recon_nubly.py
+[?25lpython recon_nubly.py
+>> [?25h
+===========================================================
+==
+  PASSIVE SECURITY RECON: https://nub.ly
+  Started: 2026-12-11T13:44:30.904711
+===========================================================
+==
+
+── [1] DNS & IP ──
+⚪ [INFO] Resolved IP
+   nub.ly → 192.124.249.12
+
+⚪ [INFO] Reverse DNS
+   cloudproxy10012.sucuri.net
+
+── [2] HTTP Redirect ──
+⚪ [INFO] HTTP redirects to HTTPS
+   301 → https://nub.ly/
+
+── [3] TLS/SSL ──
+⚪ [INFO] TLS version: TLSv1.3
+   Cipher: TLS_AES_256_GCM_SHA384
+
+⚪ [INFO] Cert expiry
+   May 18 23:59:59 2027 GMT
+
+⚪ [INFO] SANs
+   *.nub.ly, nub.ly
+
+── [4] Security Headers ──
+⚪ [INFO] Present: Strict-Transport-Security
+   max-age=31536000
+
+⚪ [INFO] Present: Content-Security-Policy
+   upgrade-insecure-requests;
+
+⚪ [INFO] Present: X-Frame-Options
+   SAMEORIGIN, SAMEORIGIN
+
+⚪ [INFO] Present: X-Content-Type-Options
+   nosniff, nosniff
+
+⚪ [INFO] Present: Referrer-Policy
+   strict-origin-when-cross-origin
+
+🔵 [LOW] Missing: Permissions-Policy
+   Permissions-Policy header missing
+
+⚪ [INFO] Present: X-XSS-Protection
+   1; mode=block
+
+⚪ [INFO] Present: Cache-Control
+   max-age=0
+
+🟡 [MEDIUM] Server info leaked: Server
+   Sucuri/Cloudproxy
+
+⚪ [INFO] HTTP Status
+   200
+
+⚪ [INFO] Content-Type
+   text/html; charset=UTF-8
+
+── [5] Sensitive Paths ──
+⚪ [INFO] Found: /robots.txt
+   User-agent: * Disallow: /gumuhin/ Allow: /gumuhin/admin-
+-ajax.php  Sitemap: https
+
+⚪ [INFO] Redirect: /sitemap.xml
+   301 → https://nub.ly/sitemap_index.xml
+
+🔵 [LOW] Forbidden (exists?): /.git/HEAD
+   403 response
+
+🔵 [LOW] Forbidden (exists?): /.env
+   403 response
+
+🔴 [HIGH] EXPOSED: /phpinfo.php
+   Status 200 | <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.
+.0 Transitional//EN" "DTD/xhtml1-trans
+
+[?25l   200
+
+⚪ [INFO] Content-Type
+   text/html; charset=UTF-8
+
+── [5] Sensitive Paths ──
+⚪ [INFO] Found: /robots.txt
+   User-agent: * Disallow: /gumuhin/ Allow: /gumuhin/admin-ajax.php  Sitemap: https
+
+⚪ [INFO] Redirect: /sitemap.xml
+   301 → https://nub.ly/sitemap_index.xml
+
+🔵 [LOW] Forbidden (exists?): /.git/HEAD
+   403 response
+
+🔵 [LOW] Forbidden (exists?): /.env
+   403 response
+
+🔴 [HIGH] EXPOSED: /phpinfo.php
+   Status 200 | <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "DTD/xhtml1-trans
+
+[?25h⚪ [INFO] Redirect: /wp-admin
+   301 → https://nub.ly/wp-admin/
+
+[?25l   text/html; charset=UTF-8
+
+── [5] Sensitive Paths ──
+⚪ [INFO] Found: /robots.txt
+   User-agent: * Disallow: /gumuhin/ Allow: /gumuhin/admin-ajax.php  Sitemap: https
+
+⚪ [INFO] Redirect: /sitemap.xml
+   301 → https://nub.ly/sitemap_index.xml
+
+🔵 [LOW] Forbidden (exists?): /.git/HEAD
+   403 response
+
+🔵 [LOW] Forbidden (exists?): /.env
+   403 response
+
+🔴 [HIGH] EXPOSED: /phpinfo.php
+   Status 200 | <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "DTD/xhtml1-trans
+
+⚪ [INFO] Redirect: /wp-admin
+   301 → https://nub.ly/wp-admin/
+
+[?25h$ python -c "import json; d=json.load(open('recon_results.json')); [print(f'[{f[\"severity\"]}] {f[\"title\"]}: {f[\"detail\"][:120]}') for f in d['findings']]"
+🔵 [LOW] Forbidden (exists?): /server-status
+   403 response
+
+── [6] URL Shortener Logic Checks ──
+🔴 [HIGH] Open redirect via /?url=https://example.com
+   Redirects to controlled URL!
+
+🔴 [HIGH] Open redirect via /go?to=https://example.com
+   Redirects to controlled URL!
+
+⚪ [INFO] Short code response
+   Status: 404 | Location: none
+
+── [7] CORS ──
+⚪ [INFO] No CORS header
+   Not reflected
+
+
+===========================================================
+==
+  SUMMARY
+===========================================================
+==
+  HIGH: 3
+  MEDIUM: 1
+  LOW: 4
+  INFO: 20
+
+  → Saved: recon_results.json
+===========================================================
+==
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\w
+workspace>[?25l> python -c "import json; d=json.load(open('recon_r
+results.json')); [print(f'[{f[\"severity\"]}] {f[\"title\"]}
+}: {f[\"detail\"][:120]}') for f in d['find
+> python -c "import json; d=json.load(open('recon_results.json')); [print(f'[{f[\"severity\"]}] {f[\"title\"]}: {f[\"detail\"][:120]}') for f in d['findings']]"
+>>[?25h
+  File "<string>", line 1
+    import json; d=json.load(open('recon_results.json')); [
+[print(f'[{f[" severity\]}]
+                                                           
+^
+SyntaxError: unterminated string literal (detected at line 
+ 1)
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\w
+workspace>[?25l
+>>[?25h[?25l=
+  HIGH: 3
+  MEDIUM: 1
+  LOW: 4
+  INFO: 20
+
+  → Saved: recon_results.json
+============================================================
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\workspace> python -c "import json; d=json.load(open('recon_results.json')); [print(f'[{f[\"severity\"]}] {f[\"title\"]}: {f[\"detail\"][:120]}') for f in d['findings']]"
+>>
+  File "<string>", line 1
+    import json; d=json.load(open('recon_results.json')); [print(f'[{f[" severity\]}]
+                                                           
+^
+SyntaxError: unterminated string literal (detected at line 1)
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\workspace>
+>>[?25h[?25l 
+>> [?25h[?25l 
+>> [?25h[?25l=
+  HIGH: 3
+  MEDIUM: 1
+  LOW: 4
+  INFO: 20
+
+  → Saved: recon_results.json
+============================================================
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\workspace> python -c "import json; d=json.load(open('recon_results.json')); [print(f'[{f[\"severity\"]}] {f[\"title\"]}: {f[\"detail\"][:120]}') for f in d['findings']]"
+>>
+  File "<string>", line 1
+    import json; d=json.load(open('recon_results.json')); [print(f'[{f[" severity\]}]
+                                                           
+^
+SyntaxError: unterminated string literal (detected at line 1)
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\workspace>
+>>[?25h[?25l=
+  HIGH: 3
+  MEDIUM: 1
+  LOW: 4
+  INFO: 20
+
+  → Saved: recon_results.json
+============================================================
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\workspace> python -c "import json; d=json.load(open('recon_results.json')); [print(f'[{f[\"severity\"]}] {f[\"title\"]}: {f[\"detail\"][:120]}') for f in d['findings']]"
+>>
+  File "<string>", line 1
+    import json; d=json.load(open('recon_results.json')); [print(f'[{f[" severity\]}]
+                                                           
+^
+SyntaxError: unterminated string literal (detected at line 1)
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\workspace>
+>>[?25h[?25l=
+  HIGH: 3
+  MEDIUM: 1
+  LOW: 4
+  INFO: 20
+
+  → Saved: recon_results.json
+============================================================
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\workspace> python -c "import json; d=json.load(open('recon_results.json')); [print(f'[{f[\"severity\"]}] {f[\"title\"]}: {f[\"detail\"][:120]}') for f in d['findings']]"
+>>
+  File "<string>", line 1
+    import json; d=json.load(open('recon_results.json')); [print(f'[{f[" severity\]}]
+                                                           
+^
+SyntaxError: unterminated string literal (detected at line 1)
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\workspace>
+>>[?25h$ python recon_deep.py
+[?25lpython recon_deep.py
+>> [?25h
+===========================================================
+=======
+  DEEP RECON: https://nub.ly
+  Started: 2026-12-11T13:48:15.454111
+===========================================================
+=======
+
+── [1] WordPress Core Enumeration ──
+⚪ [INFO] [WordPress] WP version not in meta tag
+   → Good — not easily enumerable from homepage
+
+🟡 [MEDIUM] [WordPress] wp-content references in HTML      
+   → Confirms WordPress backend despite obfuscated admin pa
+ath
+
+🟡 [MEDIUM] [WordPress] WordPress theme name exposed       
+   → Theme: yootheme-nub
+
+🟡 [MEDIUM] [WordPress] WordPress plugins exposed (7 found)
+   → Plugins: search-filter-pro, leaflet-map, formidable, l
+libyanspider-base, ls-iban-generator-plugin, add-to-any, *  
+
+── [2] WordPress User Enumeration ──
+[?25l=================================================================
+  DEEP RECON: https://nub.ly
+  Started: 2026-12-11T13:48:15.454111
+=================================================================
+
+── [1] WordPress Core Enumeration ──
+⚪ [INFO] [WordPress] WP version not in meta tag
+   → Good — not easily enumerable from homepage
+
+🟡 [MEDIUM] [WordPress] wp-content references in HTML      
+   → Confirms WordPress backend despite obfuscated admin path
+
+🟡 [MEDIUM] [WordPress] WordPress theme name exposed       
+   → Theme: yootheme-nub
+
+🟡 [MEDIUM] [WordPress] WordPress plugins exposed (7 found)
+   → Plugins: search-filter-pro, leaflet-map, formidable, libyanspider-base, ls-iban-generator-plugin, add-to-any, *  
+
+── [2] WordPress User Enumeration ──
+[?25h── [3] WordPress Special Files ──
+🟡 [MEDIUM] [WordPress] ACCESSIBLE: /wp-cron.php
+   → wp-cron.php publicly accessible — DoS via repeated req
+quests | Snippet:
+
+⚪ [INFO] [WordPress] Redirect: /gumuhin/
+   → → https://nub.ly/gumuhin.php?redirect_to=https%3A%2F%2
+2Fnub.ly%2Fgumuhin%2F&reauth=
+
+🔴 [HIGH] [WordPress] ACCESSIBLE: /gumuhin/install.php
+   → WordPress install.php — if accessible, full site reset
+t possible! | Snippet: <!DOCTYPE html> <html dir="rtl" lang=
+="ar"> <head>    <meta name="viewport" content
+
+── [4] XML-RPC Deep Check ──
+⚪ [INFO] [WordPress] XML-RPC status: 403
+   → <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="vie
+
+── [5] URL Shortener Specific Checks ──
+⚪ [INFO] [ShortURL] /a → internal redirect
+   → https://nub.ly/services/account-child/
+
+⚪ [INFO] [ShortURL] /1 → internal redirect
+   → https://nub.ly/
+
+⚪ [INFO] [ShortURL] /home → internal redirect
+   → https://nub.ly/
+
+🟡 [MEDIUM] [API] Non-404 on API path: /new
+   → Status: 301 | 
+
+── [6] Information Disclosure ──
+── [7] Common Subdomains ──
+C:\Users\dell\AppData\Local\Python\pythoncore-3.14-64\Lib\s
+site-packages\urllib3\connectionpool.py:1129: InsecureReques
+stWarning: Unverified HTTPS request is being made to host 'w
+www.nub.ly'. Adding certificate verification is strongly adv
+vised. See: https://urllib3.readthedocs.io/en/latest/advance
+ed-usage.html#tls-warnings
+  warnings.warn(
+🟡 [MEDIUM] [Subdomain] Subdomain active: www.nub.ly
+   → IP: 192.124.249.12 | HTTPS status: 301
+
+C:\Users\dell\AppData\Local\Python\pythoncore-3.14-64\Lib\s
+site-packages\urllib3\connectionpool.py:1129: InsecureReques
+stWarning: Unverified HTTPS request is being made to host 'h
+help.nub.ly'. Adding certificate verification is strongly ad
+dvised. See: https://urllib3.readthedocs.io/en/latest/advanc
+ced-usage.html#tls-warnings
+  warnings.warn(
+🟡 [MEDIUM] [Subdomain] Subdomain active: help.nub.ly
+   → IP: 188.34.152.7 | HTTPS status: 200
+
+── [8] HTTP Methods ──
+⚪ [INFO] [Methods] HTTP PUT → 403
+   → Blocked as expected
+
+⚪ [INFO] [Methods] HTTP DELETE → 403
+   → Blocked as expected
+
+⚪ [INFO] [Methods] HTTP PATCH → 403
+   → Blocked as expected
+
+⚪ [INFO] [Methods] HTTP TRACE → 405
+   → Blocked as expected
+
+⚪ [INFO] [Methods] OPTIONS response
+   → Allow: 
+
+⚪ [INFO] [Methods] HTTP CONNECT → 400
+   → Blocked as expected
+
+── [9] Cookie Analysis ──
+── [10] Rate Limiting Test ──
+🔵 [LOW] [RateLimit] No rate limiting detected on homepage
+   → 10 rapid requests all succeeded — may be exploitable o
+on API endpoints
+
+── [11] HSTS Details ──
+🔵 [LOW] [HSTS] HSTS missing 'preload' directive
+   → Current: max-age=31536000
+
+🔵 [LOW] [HSTS] HSTS missing 'includeSubDomains'
+   → Current: max-age=31536000
+
+── [12] Timing Analysis ──
+[?25l⚪ [INFO] [Methods] HTTP TRACE → 405
+   → Blocked as expected
+
+⚪ [INFO] [Methods] OPTIONS response
+   → Allow:
+
+⚪ [INFO] [Methods] HTTP CONNECT → 400
+   → Blocked as expected
+
+── [9] Cookie Analysis ──
+── [10] Rate Limiting Test ──
+🔵 [LOW] [RateLimit] No rate limiting detected on homepage 
+   → 10 rapid requests all succeeded — may be exploitable on API endpoints
+
+── [11] HSTS Details ──
+🔵 [LOW] [HSTS] HSTS missing 'preload' directive
+   → Current: max-age=31536000
+
+🔵 [LOW] [HSTS] HSTS missing 'includeSubDomains'
+   → Current: max-age=31536000
+
+── [12] Timing Analysis ──
+[?25h⚪ [INFO] [Timing] Response timing (5 samples)
+   → Times: [2.244, 2.098, 2.1, 2.052, 1.902] | Avg: 2.079s
+
+🔵 [LOW] [Timing] High average response time
+   → Avg 2.08s — could indicate server-side processing or s
+slow origin
+
+
+===========================================================
+=======
+  DEEP RECON SUMMARY
+===========================================================
+=======
+  HIGH: 1
+  MEDIUM: 7
+  LOW: 4
+  INFO: 13
+
+  → Saved: recon_deep_results.json
+===========================================================
+=======
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\w
+workspace>[?25l
+>>[?25h$ python recon_extended.py
+[?25lpython recon_extended.py
+>> [?25h
+===========================================================
+==
+  EXTENDED RECON: https://nub.ly
+  2026-12-11T13:54:09.415635
+===========================================================
+==
+
+── [1] phpinfo.php Deep Extract ──
+🔴 [HIGH] PHP Version: 8.4.28
+   → Check https://www.cvedetails.com/product/128/PHP-PHP.h
+html for CVEs
+
+⚪ [INFO] PHP setting: display_errors = Off
+   → Extracted from phpinfo.php
+
+⚪ [INFO] PHP setting: allow_url_include = Off
+   → Extracted from phpinfo.php
+
+⚪ [INFO] PHP setting: allow_url_fopen = On
+   → Extracted from phpinfo.php
+
+⚪ [INFO] PHP setting: expose_php = Off
+   → Extracted from phpinfo.php
+
+⚪ [INFO] PHP setting: file_uploads = On
+   → Extracted from phpinfo.php
+
+⚪ [INFO] Loaded PHP extensions (0 found)
+   →
+
+🔴 [HIGH] Full phpinfo.php accessible
+   → Size: 95452 bytes — delete this file immediately!     
+
+── [2] WordPress REST API ──
+── [3] User Enumeration ──
+── [4] Formidable Forms Plugin Checks ──
+🟡 [MEDIUM] Formidable path responds: /?frm_action=create&f
+form_id=1
+   → <!DOCTYPE html> <html dir="rtl" lang="ar" prefix="og: 
+ https://ogp.me/ns#">     <head>         <meta
+
+🟡 [MEDIUM] Formidable path responds: /?frm_action=create&f
+form_id=2
+   → <!DOCTYPE html> <html dir="rtl" lang="ar" prefix="og: 
+ https://ogp.me/ns#">     <head>         <meta
+
+── [5] Short Code Enumeration ──
+[?25l⚪ [INFO] PHP setting: file_uploads = On
+   → Extracted from phpinfo.php
+
+⚪ [INFO] Loaded PHP extensions (0 found)
+   →
+
+🔴 [HIGH] Full phpinfo.php accessible
+   → Size: 95452 bytes — delete this file immediately!     
+
+── [2] WordPress REST API ──
+── [3] User Enumeration ──
+── [4] Formidable Forms Plugin Checks ──
+🟡 [MEDIUM] Formidable path responds: /?frm_action=create&form_id=1
+   → <!DOCTYPE html> <html dir="rtl" lang="ar" prefix="og: https://ogp.me/ns#">     <head>         <meta
+
+🟡 [MEDIUM] Formidable path responds: /?frm_action=create&form_id=2
+   → <!DOCTYPE html> <html dir="rtl" lang="ar" prefix="og: https://ogp.me/ns#">     <head>         <meta
+
+── [5] Short Code Enumeration ──
+[?25h── [6] WordPress Login Security ──
+🟡 [MEDIUM] Login page accessible: /gumuhin.php
+   → No lockout policy visible from outside
+
+🟡 [MEDIUM] No CAPTCHA on login page: /gumuhin.php
+   → Brute force possible without lockout
+
+⚪ [INFO] Login POST tested
+   → <!DOCTYPE html>    <html dir="rtl" lang="ar">      <he
+ead>     <meta http-equiv="Content-T
+
+── [7] XML-RPC Status ──
+⚪ [INFO] XML-RPC blocked by WAF (403)
+   → Good
+
+── [8] Install.php Deep Check ──
+⚪ [CRITICAL] install.php is INTERACTIVE — database reset p
+possible!
+   → Page contains setup wizard UI: <!DOCTYPE html> <html d
+dir="rtl" lang="ar"> <head>      <meta name="viewport" conte
+ent="width=device-width, initial-scale=1.0" />   <meta http-
+-equiv="Conten
+
+── [9] Archive.org / Historical ──
+⚪ [INFO] Wayback Machine snapshot found
+   → URL: http://web.archive.org/web/20261015045847/https:/
+//nub.ly/ | Date: 20261015045847
+
+── [10] Certificate Transparency ──
+⚪ [INFO] crt.sh query failed
+   → HTTPSConnectionPool(host='crt.sh', port=443): Read tim
+med out
+
+
+===========================================================
+==
+  CRITICAL: 1
+  HIGH: 2
+  MEDIUM: 4
+  INFO: 10
+
+  → Saved: recon_extended_results.json
+===========================================================
+==
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\w
+workspace>[?25l
+>>[?25h[?25l── [9] Archive.org / Historical ──
+⚪ [INFO] Wayback Machine snapshot found
+   → URL: http://web.archive.org/web/20261015045847/https://nub.ly/ | Date: 20261015045847
+
+── [10] Certificate Transparency ──
+⚪ [INFO] crt.sh query failed
+   → HTTPSConnectionPool(host='crt.sh', port=443): Read timed out
+
+
+============================================================
+  CRITICAL: 1
+  HIGH: 2
+  MEDIUM: 4
+  INFO: 10
+
+  → Saved: recon_extended_results.json
+============================================================
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\workspace>
+>>[?25h$ python -c "import json; d=json.load(open('recon_extended_results.json')); [print(f'[{f[\"severity\"]}] {f[\"title\"]}') for f in d['findings'] if f['severity'] in ('HIGH','MEDIUM','CRITICAL')]"
+[?25lp
+>> [?25h[?25l> python -c "import json; d=json.load(open('recon_extended_results.json')); [print(f'[{f[\"severity\"]}] {f[\"
+"title\"]}') for f in d['findings'] if f['severity'] in ('HI
+IGH','MEDIUM','CRIT
+> python -c "import json; d=json.load(open('recon_extended_results.json')); [print(f'[{f[\"severity\"]}] {f[\"title\"]}') for f in d['findings'] if f['severity'] in ('HIGH','MEDIUM','CRITICAL')]"
+>>[?25h
+  File "<string>", line 1
+    import json; d=json.load(open('recon_extended_results.j
+json')); [print(f'[{f[" severity\]}]
+                                                           
+^
+SyntaxError: unterminated string literal (detected at line 
+ 1)
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\w
+workspace>[?25l
+>>[?25h$ python show_results.py
+[?25lpython show_results.py
+>> [?25h
+Total findings: 17
+
+[HIGH] PHP Version: 8.4.28
+   Check https://www.cvedetails.com/product/128/PHP-PHP.htm
+ml for CVEs
+
+[HIGH] Full phpinfo.php accessible
+   Size: 95452 bytes — delete this file immediately!       
+
+[MEDIUM] Formidable path responds: /?frm_action=create&form
+m_id=1
+   <!DOCTYPE html> <html dir="rtl" lang="ar" prefix="og: ht
+ttps://ogp.me/ns#">     <head>         <meta
+
+[MEDIUM] Formidable path responds: /?frm_action=create&form
+m_id=2
+   <!DOCTYPE html> <html dir="rtl" lang="ar" prefix="og: ht
+ttps://ogp.me/ns#">     <head>         <meta
+
+[MEDIUM] Login page accessible: /gumuhin.php
+   No lockout policy visible from outside
+
+[MEDIUM] No CAPTCHA on login page: /gumuhin.php
+   Brute force possible without lockout
+
+[CRITICAL] install.php is INTERACTIVE — database reset poss
+sible!
+   Page contains setup wizard UI: <!DOCTYPE html> <html dir
+r="rtl" lang="ar"> <head>        <meta name="viewport" conte
+ent="width=device-width, initial-scale=1.0
+
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\w
+workspace>[?25l
+>>[?25h[?25l_id=1
+   <!DOCTYPE html> <html dir="rtl" lang="ar" prefix="og: https://ogp.me/ns#">     <head>         <meta
+
+[MEDIUM] Formidable path responds: /?frm_action=create&form_id=2
+   <!DOCTYPE html> <html dir="rtl" lang="ar" prefix="og: https://ogp.me/ns#">     <head>         <meta
+
+[MEDIUM] Login page accessible: /gumuhin.php
+   No lockout policy visible from outside
+
+[MEDIUM] No CAPTCHA on login page: /gumuhin.php
+   Brute force possible without lockout
+
+[CRITICAL] install.php is INTERACTIVE — database reset possible!
+   Page contains setup wizard UI: <!DOCTYPE html> <html dir="rtl" lang="ar"> <head>        <meta name="viewport" content="width=device-width, initial-scale=1.0
+
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\workspace>
+>>[?25h[?25l_id=1
+   <!DOCTYPE html> <html dir="rtl" lang="ar" prefix="og: https://ogp.me/ns#">     <head>         <meta
+
+[MEDIUM] Formidable path responds: /?frm_action=create&form_id=2
+   <!DOCTYPE html> <html dir="rtl" lang="ar" prefix="og: https://ogp.me/ns#">     <head>         <meta
+
+[MEDIUM] Login page accessible: /gumuhin.php
+   No lockout policy visible from outside
+
+[MEDIUM] No CAPTCHA on login page: /gumuhin.php
+   Brute force possible without lockout
+
+[CRITICAL] install.php is INTERACTIVE — database reset possible!
+   Page contains setup wizard UI: <!DOCTYPE html> <html dir="rtl" lang="ar"> <head>        <meta name="viewport" content="width=device-width, initial-scale=1.0
+
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\workspace>
+>>[?25h$ python snake.py
+[?25lpython snake.p
+>> python snake.py
+>> [?25h
+PS K:\runx-agent\workspace\code ai\workspace\code-ai-node\w
+workspace>[?25l
+>>[?25h
